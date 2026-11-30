@@ -1,0 +1,5 @@
+technology_folders = {
+	giantess_folder = {
+		ledger = army
+	}
+}

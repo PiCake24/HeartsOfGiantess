@@ -1,0 +1,58 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_archetype_giantess_equipment_medium"
+		texturefile = "gfx/interface/archetypes/archetype_infantry_equipment.dds"
+	}
+	SpriteType = {
+		name = "GFX_sp_giantess_tech_medium"
+		texturefile = "gfx/interface/technologies/tech_special_forces.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_growth_serum_tech_medium"
+		texturefile = "gfx/interface/technologies/tech_special_forces.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_weapon_heavy_tech_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_protection_reinforced_tech_medium"
+		texturefile = "gfx/interface/technologies/basic_heavy_armor_scheme.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_mobility_sprint_tech_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_support_targeting_tech_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_support_command_network_tech_medium"
+		texturefile = "gfx/interface/technologies/radio_detection.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_mobility_long_stride_tech_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_protection_reactive_tech_medium"
+		texturefile = "gfx/interface/technologies/improved_heavy_armor_scheme.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_weapon_flak_tech_medium"
+		texturefile = "gfx/interface/technologies/anti_air_equipment.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_weapon_siege_tech_medium"
+		texturefile = "gfx/interface/technologies/super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_sustenance_rations_tech_medium"
+		texturefile = "gfx/interface/technologies/tech_special_forces.dds"
+	}
+	SpriteType = {
+		name = "GFX_giantess_sustenance_preserved_tech_medium"
+		texturefile = "gfx/interface/technologies/tech_special_forces.dds"
+	}
+}

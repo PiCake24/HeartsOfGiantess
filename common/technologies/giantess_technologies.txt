@@ -1,0 +1,64 @@
+technologies = {
+	giantess_growth_serum_tech = {
+		research_cost = 1.5
+		start_year = 1936
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = giantess_growth_serum_daily_breakthrough_tt
+			}
+		}
+		folder = { name = giantess_folder position = { x = 0 y = 0 } }
+		categories = { infantry_weapons }
+		ai_will_do = { factor = 1 }
+	}
+
+	sp_giantess_tech = {
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_giantess_awakening
+			}
+		}
+		is_special_project_tech = yes
+		research_cost = 2
+		start_year = 1938
+		path = {
+			leads_to_tech = giantess_weapon_heavy_tech
+			research_cost_coeff = 1
+		}
+		folder = {
+			name = giantess_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = { infantry_weapons }
+		enable_subunits = { giantess }
+		enable_equipments = { 
+			giantess_5m 
+			giantess_20m
+			giantess_100m
+		}
+		enable_equipment_modules = {
+			giantess_weapon_standard
+			giantess_weapon_heavy
+			giantess_weapon_flak
+			giantess_weapon_siege
+			
+			giantess_protection_civilian_clothes
+			giantess_protection_light_armor
+			giantess_protection_heavy_armor
+			
+			giantess_mobility_barefoot
+			giantess_mobility_socks
+			giantess_mobility_shoes
+			
+			giantess_support_standard
+			giantess_equipment_field_kit
+			giantess_support_targeting
+			giantess_support_command_network
+			
+			giantess_sustenance_malnourished
+			giantess_sustenance_standard_rations
+			giantess_sustenance_feast
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

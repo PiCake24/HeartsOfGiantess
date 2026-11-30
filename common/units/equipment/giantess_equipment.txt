@@ -1,0 +1,147 @@
+equipments = {
+	giantess = {
+		year = 1936
+		is_archetype = yes
+		is_buildable = no
+		is_frame = yes
+		picture = archetype_giantess_equipment
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_armor
+		priority = 2000
+
+		can_be_produced = {
+			has_dlc = "No Step Back"
+		}
+
+		module_slots = {
+			giantess_weapon_slot = {
+				required = yes
+				allowed_module_categories = { giantess_weapon }
+			}
+			giantess_armor_slot = {
+				required = yes
+				allowed_module_categories = { giantess_armor }
+			}
+			giantess_footwear_slot = {
+				required = yes
+				allowed_module_categories = { giantess_footwear }
+			}
+			giantess_equipment_slot_1 = {
+				required = no
+				allowed_module_categories = { giantess_equipment_modules }
+			}
+			giantess_equipment_slot_2 = {
+				required = no
+				allowed_module_categories = { giantess_equipment_modules }
+			}
+			giantess_sustenance_slot = {
+				required = yes
+				allowed_module_categories = { giantess_sustenance }
+			}
+		}
+
+		# Each equipment support module can be used at most once per design.
+		module_count_limit = {
+			module = giantess_support_standard
+			count < 2
+		}
+		module_count_limit = {
+			module = giantess_equipment_field_kit
+			count < 2
+		}
+		module_count_limit = {
+			module = giantess_support_targeting
+			count < 2
+		}
+		module_count_limit = {
+			module = giantess_support_command_network
+			count < 2
+		}
+
+		default_modules = {
+			giantess_weapon_slot = giantess_weapon_standard
+			giantess_armor_slot = giantess_protection_civilian_clothes
+			giantess_footwear_slot = giantess_mobility_barefoot
+			giantess_sustenance_slot = giantess_sustenance_standard_rations
+		}
+
+		fuel_consumption = 0
+		lend_lease_cost = 100
+	}
+
+	giantess_5m = {
+		abbreviation = "GT0"
+		derived_variant_name = giantess_5m
+		year = 1936
+		archetype = giantess
+		
+		armor_value = 10
+		
+		priority = 2000
+		visual_level = 0
+		module_slots = inherit
+		
+		max_strength = 50
+	}
+	giantess_20m = {
+		abbreviation = "GT1"
+		derived_variant_name = giantess_20m
+		year = 1940
+		archetype = giantess
+		
+		armor_value = 20
+		
+		priority = 2000
+		parent = giantess_5m
+		visual_level = 1
+		module_slots = inherit
+		
+		max_strength = 75
+		
+		module_add_stats_multiplier = {
+			max_strength = 0.5
+			maximum_speed = 0.5
+			soft_attack = 0.5
+			hard_attack = 0.5
+			air_attack = 0.5
+			ap_attack = 0.25
+			breakthrough = 0.25
+			defense = 0.25
+			suppression = 0.5
+			recon = 0.5
+			supply_consumption = 2
+			build_cost_ic = 2
+		}
+	}
+	giantess_100m = {
+		abbreviation = "GT2"
+		derived_variant_name = giantess_100m
+		year = 1943
+		archetype = giantess
+		
+		armor_value = 40
+		
+		priority = 2000
+		parent = giantess_20m
+		visual_level = 2
+		module_slots = inherit
+		
+		max_strength = 125
+		
+		module_add_stats_multiplier = {
+			max_strength = 1.25
+			maximum_speed = 1.25
+			soft_attack = 1.25
+			hard_attack = 1.25
+			air_attack = 1.25
+			ap_attack = 0.6
+			breakthrough = 0.6
+			defense = 0.6
+			suppression = 1.25
+			recon = 1.25
+			supply_consumption = 4
+			build_cost_ic = 4
+		}
+	}
+}

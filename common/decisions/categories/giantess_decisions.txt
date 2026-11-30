@@ -1,0 +1,10 @@
+giantess_operations = {
+	icon = generic_research
+	allowed = { always = yes }
+	visible = {
+		OR = {
+			NOT = { has_tech = giantess_growth_serum_tech }
+			NOT = { has_tech = giantess_sustenance_preserved_tech }
+		}
+	}
+}

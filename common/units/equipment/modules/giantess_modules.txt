@@ -1,0 +1,257 @@
+equipment_modules = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+
+	giantess_weapon_standard = {
+		abbreviation = "GWS"
+		category = giantess_weapon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			#soft_attack = 100
+			#hard_attack = 80
+			#ap_attack = 80
+			#air_attack = 20
+			#reliability = 0.05
+			#build_cost_ic = 25
+		}
+		xp_cost = 1
+		build_cost_resources = { steel = 8 tungsten = 3 chromium = 1 }
+	}
+
+	giantess_weapon_heavy = {
+		abbreviation = "GWH"
+		category = giantess_weapon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			soft_attack = 130
+			hard_attack = 110
+			ap_attack = 130
+			air_attack = 5
+			reliability = -0.1
+			build_cost_ic = 35
+		}
+		xp_cost = 2
+		build_cost_resources = { steel = 10 tungsten = 6 chromium = 2 }
+	}
+
+	giantess_weapon_flak = {
+		abbreviation = "GAF"
+		category = giantess_weapon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			soft_attack = 75
+			hard_attack = 65
+			ap_attack = 65
+			air_attack = 55
+			reliability = 0.02
+			build_cost_ic = 30
+		}
+		xp_cost = 2
+		build_cost_resources = { steel = 8 aluminium = 5 tungsten = 3 }
+	}
+
+	giantess_weapon_siege = {
+		abbreviation = "GWSG"
+		category = giantess_weapon
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			soft_attack = 200
+			hard_attack = 165
+			ap_attack = 190
+			air_attack = -10
+			reliability = -0.15
+			build_cost_ic = 45
+		}
+		xp_cost = 3
+		build_cost_resources = { steel = 14 tungsten = 10 chromium = 4 }
+	}
+
+	giantess_protection_civilian_clothes = {
+		abbreviation = "GPS"
+		category = giantess_armor
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+		#	defense = 100
+		#	armor_value = 80
+		#	hardness = 0.1
+		#	max_strength = 0.05
+		#	reliability = 0.05
+			build_cost_ic = 2
+		}
+		xp_cost = 1
+		build_cost_resources = { rubber = 10 }
+	}
+
+	giantess_protection_light_armor = {
+		abbreviation = "GPR"
+		category = giantess_armor
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			defense = 130
+			armor_value = 110
+			hardness = 0.15
+			max_strength = 0.1
+			reliability = -0.05
+			build_cost_ic = 35
+		}
+		xp_cost = 2
+		build_cost_resources = { steel = 12 chromium = 6 rubber = 10 }
+	}
+
+	giantess_protection_heavy_armor = {
+		abbreviation = "GPRX"
+		category = giantess_armor
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			defense = 170
+			armor_value = 145
+			hardness = 0.25
+			max_strength = 0.15
+			reliability = -0.08
+			build_cost_ic = 45
+		}
+		xp_cost = 3
+		build_cost_resources = { steel = 16 chromium = 9 tungsten = 3 }
+	}
+
+	giantess_mobility_barefoot = {
+		abbreviation = "GMS"
+		category = giantess_footwear
+		sfx = sfx_ui_sd_module_engine
+		xp_cost = 1
+		add_stats = {
+			maximum_speed = 4
+		}
+		build_cost_resources = {  }
+	}
+
+	giantess_mobility_socks = {
+		abbreviation = "GSP"
+		category = giantess_footwear
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			maximum_speed = 5
+			armor_value = 5
+			hardness = 0.05
+			defense = 20
+			reliability = -0.15
+			build_cost_ic = 30
+		}
+		xp_cost = 2
+		build_cost_resources = { rubber = 5 }
+	}
+
+	giantess_mobility_shoes = {
+		abbreviation = "GLS"
+		category = giantess_footwear
+		sfx = sfx_ui_sd_module_engine
+		add_stats = {
+			maximum_speed = 7
+			armor_value = 10
+			hardness = 0.1
+			defense = 35
+			reliability = -0.05
+			build_cost_ic = 40
+		}
+		xp_cost = 3
+		build_cost_resources = { steel = 5 aluminium = 5 rubber = 6 }
+	}
+
+	giantess_support_standard = {
+		abbreviation = "GSS"
+		category = giantess_equipment_modules
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			recon = 2
+			reliability = 0.05
+			defense = 75
+			breakthrough = 250
+			build_cost_ic = 25
+		}
+		xp_cost = 1
+		build_cost_resources = { steel = 5 aluminium = 5 rubber = 3 }
+	}
+
+	giantess_equipment_field_kit = {
+		abbreviation = "GEK"
+		category = giantess_equipment_modules
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			recon = 1
+			reliability = 0.03
+			defense = 35
+			breakthrough = 75
+			build_cost_ic = 18
+		}
+		xp_cost = 1
+		build_cost_resources = { steel = 3 aluminium = 3 rubber = 2 }
+	}
+
+	giantess_support_targeting = {
+		abbreviation = "GST"
+		category = giantess_equipment_modules
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			recon = 5
+			reliability = 0.02
+			defense = 25
+			breakthrough = 150
+			build_cost_ic = 30
+		}
+		xp_cost = 2
+		build_cost_resources = { aluminium = 6 rubber = 4 tungsten = 2 }
+	}
+
+	giantess_support_command_network = {
+		abbreviation = "GCN"
+		category = giantess_equipment_modules
+		sfx = sfx_ui_sd_module_turret
+		add_stats = {
+			recon = 8
+			reliability = 0.03
+			defense = 75
+			breakthrough = 325
+			build_cost_ic = 40
+		}
+		xp_cost = 3
+		build_cost_resources = { steel = 6 aluminium = 10 rubber = 7 tungsten = 3 }
+	}
+
+	giantess_sustenance_malnourished = {
+		abbreviation = "GSSU"
+		category = giantess_sustenance
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			max_strength = 0.3
+			reliability = -0.5
+			supply_consumption = 0.1
+		}
+		xp_cost = 1
+		build_cost_resources = {  }
+	}
+
+	giantess_sustenance_standard_rations = {
+		abbreviation = "GSR"
+		category = giantess_sustenance
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			supply_consumption = 0.3
+		}
+		xp_cost = 2
+		build_cost_resources = {  }
+	}
+
+	giantess_sustenance_feast = {
+		abbreviation = "GSPV"
+		category = giantess_sustenance
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			max_strength = 10
+			reliability = 0.1
+			supply_consumption = 0.6
+		}
+		xp_cost = 3
+		build_cost_resources = {  }
+	}
+}

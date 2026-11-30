@@ -1,0 +1,23 @@
+sp_giantess_awakening = {
+	specialization = specialization_giantess
+	prototype_time = sp_time.prototype.medium
+	complexity = sp_complexity.medium
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = {
+		resources = {
+			steel = 20
+			aluminium = 15
+			rubber = 15
+			tungsten = 10
+			chromium = 10
+		}
+	}
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_TECH
+				TECH = sp_giantess_tech
+			}
+		}
+	}
+}

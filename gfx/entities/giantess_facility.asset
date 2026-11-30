@@ -1,0 +1,9 @@
+entity = {
+	name = "giantess_facility"
+	pdxmesh = "building_land_facility"
+
+	default_state = "idle"
+	state = { name = "idle"
+		event = { time = 0.1 node = "lamp" particle = "lamp_green_particle" }
+	}
+}

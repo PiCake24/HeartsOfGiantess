@@ -1,0 +1,5 @@
+specialization_giantess = {
+	blueprint_image = GFX_generic_tank_blueprint_background
+	color = { 220 80 160 }
+	program_background = "GFX_sp_facility_card_bg"
+}

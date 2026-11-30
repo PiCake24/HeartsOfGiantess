@@ -1,0 +1,15 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_tech = giantess_growth_serum_tech
+				}
+				add_breakthrough_progress = {
+					specialization = specialization_giantess
+					value = 0.003
+				}
+			}
+		}
+	}
+}
