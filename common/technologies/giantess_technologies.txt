@@ -38,9 +38,12 @@ technologies = {
 		}
 		enable_equipment_modules = {
 			giantess_weapon_standard
+			giantess_weapon_light
+			giantess_weapon_light_improved
+			giantess_weapon_light_advanced
 			giantess_weapon_heavy
-			giantess_weapon_flak
-			giantess_weapon_siege
+			giantess_weapon_heavy_improved
+			giantess_weapon_heavy_advanced
 			
 			giantess_protection_civilian_clothes
 			giantess_protection_light_armor
@@ -50,14 +53,16 @@ technologies = {
 			giantess_mobility_socks
 			giantess_mobility_shoes
 			
-			giantess_support_standard
-			giantess_equipment_field_kit
-			giantess_support_targeting
-			giantess_support_command_network
-			
 			giantess_sustenance_malnourished
 			giantess_sustenance_standard_rations
 			giantess_sustenance_feast
+			
+			giantess_equipment_camouflage
+			giantess_equipment_radio
+			giantess_equipment_optics
+			giantess_equipment_medical
+			giantess_equipment_maintenance
+			giantess_equipment_suppression
 		}
 		ai_will_do = { factor = 1 }
 	}

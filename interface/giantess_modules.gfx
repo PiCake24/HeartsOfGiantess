@@ -1,87 +1,112 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_giantess_weapon_standard"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_machine_gun.dds"
+		textureFile = "gfx/interface/giantess_weapon_standard.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_giantess_weapon_light"
+		textureFile = "gfx/interface/giantess_weapon_light.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_giantess_weapon_light_improved"
+		textureFile = "gfx/interface/giantess_weapon_light_improved.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_giantess_weapon_light_advanced"
+		textureFile = "gfx/interface/giantess_weapon_light_advanced.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_EMI_giantess_weapon_heavy"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_cannon.dds"
+		textureFile = "gfx/interface/giantess_weapon_heavy.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_weapon_flak"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_aa_gun.dds"
+		name = "GFX_EMI_giantess_weapon_heavy_improved"
+		textureFile = "gfx/interface/giantess_weapon_heavy_improved.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_weapon_siege"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_cannon.dds"
+		name = "GFX_EMI_giantess_weapon_heavy_advanced"
+		textureFile = "gfx/interface/giantess_weapon_heavy_advanced.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_protection_standard"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_riveted_armor.dds"
+		name = "GFX_EMI_giantess_protection_civilian_clothes"
+		textureFile = "gfx/interface/giantess_protection_civilian_clothes.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_protection_reinforced"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_welded_armor.dds"
+		name = "GFX_EMI_giantess_protection_light_armor"
+		textureFile = "gfx/interface/giantess_protection_light_armor.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_protection_reactive"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_welded_armor.dds"
+		name = "GFX_EMI_giantess_protection_heavy_armor"
+		textureFile = "gfx/interface/giantess_protection_heavy_armor.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_mobility_standard"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_diesel_engine.dds"
+		name = "GFX_EMI_giantess_mobility_barefoot"
+		textureFile = "gfx/interface/giantess_mobility_barefoot.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_mobility_sprint"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_gas_turbine_engine.dds"
+		name = "GFX_EMI_giantess_mobility_socks"
+		textureFile = "gfx/interface/giantess_mobility_socks.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_mobility_long_stride"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_gas_turbine_engine.dds"
+		name = "GFX_EMI_giantess_mobility_shoes"
+		textureFile = "gfx/interface/giantess_mobility_shoes.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_support_standard"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_radio_1.dds"
+		name = "GFX_EMI_giantess_sustenance_malnourished"
+		textureFile = "gfx/interface/giantess_sustenance_malnourished.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_support_targeting"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_radio_3.dds"
+		name = "GFX_EMI_giantess_sustenance_standard_rations"
+		textureFile = "gfx/interface/giantess_sustenance_standard_rations.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_equipment_field_kit"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_extra_ammo_storage.dds"
+		name = "GFX_EMI_giantess_sustenance_feast"
+		textureFile = "gfx/interface/giantess_sustenance_feast.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_support_command_network"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_radio_3.dds"
+		name = "GFX_EMI_giantess_equipment_camouflage"
+		textureFile = "gfx/interface/giantess_equipment_camouflage.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_sustenance_standard"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_fuel_drum.dds"
+		name = "GFX_EMI_giantess_equipment_radio"
+		textureFile = "gfx/interface/giantess_equipment_radio.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_sustenance_rations"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_extra_ammo_storage.dds"
+		name = "GFX_EMI_giantess_equipment_optics"
+		textureFile = "gfx/interface/giantess_equipment_optics.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EMI_giantess_sustenance_preserved"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_wet_ammo_storage.dds"
+		name = "GFX_EMI_giantess_equipment_medical"
+		textureFile = "gfx/interface/giantess_equipment_medical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_giantess_equipment_maintenance"
+		textureFile = "gfx/interface/giantess_equipment_maintenance.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_giantess_equipment_suppression"
+		textureFile = "gfx/interface/giantess_equipment_suppression.dds"
 		legacy_lazy_load = no
 	}
 }

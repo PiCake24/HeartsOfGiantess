@@ -35,6 +35,10 @@ equipments = {
 				required = no
 				allowed_module_categories = { giantess_equipment_modules }
 			}
+			giantess_equipment_slot_3 = {
+				required = no
+				allowed_module_categories = { giantess_equipment_modules }
+			}
 			giantess_sustenance_slot = {
 				required = yes
 				allowed_module_categories = { giantess_sustenance }
@@ -43,19 +47,27 @@ equipments = {
 
 		# Each equipment support module can be used at most once per design.
 		module_count_limit = {
-			module = giantess_support_standard
+			module = giantess_equipment_camouflage
 			count < 2
 		}
 		module_count_limit = {
-			module = giantess_equipment_field_kit
+			module = giantess_equipment_radio
 			count < 2
 		}
 		module_count_limit = {
-			module = giantess_support_targeting
+			module = giantess_equipment_optics
 			count < 2
 		}
 		module_count_limit = {
-			module = giantess_support_command_network
+			module = giantess_equipment_medical
+			count < 2
+		}
+		module_count_limit = {
+			module = giantess_equipment_maintenance
+			count < 2
+		}
+		module_count_limit = {
+			module = giantess_equipment_suppression
 			count < 2
 		}
 
@@ -110,8 +122,8 @@ equipments = {
 			defense = 0.25
 			suppression = 0.5
 			recon = 0.5
-			supply_consumption = 2
-			build_cost_ic = 2
+			supply_consumption = 0.5
+			build_cost_ic = 0.5
 		}
 	}
 	giantess_100m = {
@@ -140,8 +152,8 @@ equipments = {
 			defense = 0.6
 			suppression = 1.25
 			recon = 1.25
-			supply_consumption = 4
-			build_cost_ic = 4
+			supply_consumption = 1.25
+			build_cost_ic = 1.25
 		}
 	}
 }
