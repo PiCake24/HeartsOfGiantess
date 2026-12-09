@@ -1,7 +1,7 @@
 sub_units = {
 	giantess = {
-		abbreviation = "GNT"
-		sprite = infantry
+		abbreviation = "GTS"
+		sprite = giantess
 		map_icon_category = infantry
 		priority = 3000
 		ai_priority = 200

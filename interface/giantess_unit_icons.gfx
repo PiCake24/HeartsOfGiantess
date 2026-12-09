@@ -1,0 +1,12 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_unit_giantess_icon_medium"
+        textureFile = "gfx/interface/counters/divisions_large/unit_giantess_icon.dds"
+        noOfFrames = 2
+    }
+	spriteType = {
+        name = "GFX_unit_giantess_icon_medium_white"
+        textureFile = "gfx/interface/counters/divisions_small/giantess_onmap_unit_icon.dds"
+        noOfFrames = 2
+    }
+}
