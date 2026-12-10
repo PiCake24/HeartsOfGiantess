@@ -104,9 +104,4 @@ spriteTypes = {
 		textureFile = "gfx/interface/giantess_equipment_maintenance.dds"
 		legacy_lazy_load = no
 	}
-	spriteType = {
-		name = "GFX_EMI_giantess_equipment_suppression"
-		textureFile = "gfx/interface/giantess_equipment_suppression.dds"
-		legacy_lazy_load = no
-	}
 }
