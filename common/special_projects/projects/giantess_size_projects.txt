@@ -1,0 +1,31 @@
+sp_giantess_20m = {
+	specialization = specialization_giantess
+	special_project_parent = { sp_giantess_awakening }
+	prototype_time = sp_time.prototype.medium
+	complexity = sp_complexity.medium
+	breakthrough_cost = { specialization_giantess = 1 }
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = {
+				localization_key = giantess_20m_project_output_tt
+			}
+		}
+		enable_equipments = { giantess_20m }
+	}
+}
+
+sp_giantess_100m = {
+	specialization = specialization_giantess
+	special_project_parent = { sp_giantess_20m }
+	prototype_time = sp_time.prototype.medium
+	complexity = sp_complexity.medium
+	breakthrough_cost = { specialization_giantess = 1 }
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = {
+				localization_key = giantess_100m_project_output_tt
+			}
+		}
+		enable_equipments = { giantess_100m }
+	}
+}

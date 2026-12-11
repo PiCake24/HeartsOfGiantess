@@ -1,0 +1,143 @@
+sp_giantess_weapon_light = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = artillery1 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 15 tungsten = 10 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_light } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_weapon_light_improved = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = artillery2 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 20 tungsten = 10 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_light_improved } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_weapon_light_advanced = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = artillery3 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 25 tungsten = 10 chromium = 5 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_light_advanced } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_weapon_heavy = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = antitank1 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 15 tungsten = 10 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_heavy } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_weapon_heavy_improved = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = antitank2 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 20 tungsten = 10 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_heavy_improved } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_weapon_heavy_advanced = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = antitank3 } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 25 tungsten = 10 chromium = 5 } }
+	project_output = { enable_equipment_modules = { giantess_weapon_heavy_advanced } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_protection_light_armor = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = basic_light_tank } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 15 rubber = 10 chromium = 5 } }
+	project_output = { enable_equipment_modules = { giantess_protection_light_armor } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_protection_heavy_armor = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = improved_light_tank } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 20 rubber = 10 chromium = 15 tungsten = 5 } }
+	project_output = { enable_equipment_modules = { giantess_protection_heavy_armor } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_mobility_socks = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { rubber = 10 } }
+	project_output = { enable_equipment_modules = { giantess_mobility_socks } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_mobility_shoes = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 5 rubber = 15 } }
+	project_output = { enable_equipment_modules = { giantess_mobility_shoes } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_equipment_camouflage = {
+	specialization = specialization_giantess
+	available = { FROM = { is_special_project_completed = sp:sp_giantess_awakening } }
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { rubber = 5 } }
+	project_output = { enable_equipment_modules = { giantess_equipment_camouflage } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_equipment_radio = {
+	specialization = specialization_giantess
+	available = {
+		FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = tech_signal_company }
+	}
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { chromium = 5 } }
+	project_output = { enable_equipment_modules = { giantess_equipment_radio } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_equipment_optics = {
+	specialization = specialization_giantess
+	available = {
+		FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = tech_recon }
+	}
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 5 } }
+	project_output = { enable_equipment_modules = { giantess_equipment_optics } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_equipment_medical = {
+	specialization = specialization_giantess
+	available = {
+		FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = tech_field_hospital }
+	}
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { steel = 5 } }
+	project_output = { enable_equipment_modules = { giantess_equipment_medical } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}
+sp_giantess_equipment_maintenance = {
+	specialization = specialization_giantess
+	available = {
+		FROM = { is_special_project_completed = sp:sp_giantess_awakening has_tech = tech_maintenance_company }
+	}
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 1 }
+	resource_cost = { resources = { aluminium = 5 } }
+	project_output = { enable_equipment_modules = { giantess_equipment_maintenance } country_effects = { custom_effect_tooltip = { localization_key = giantess_module_unlocked_tt } } }
+}

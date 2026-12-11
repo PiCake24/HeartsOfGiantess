@@ -21,48 +21,19 @@ technologies = {
 		is_special_project_tech = yes
 		research_cost = 2
 		start_year = 1938
-		path = {
-			leads_to_tech = giantess_weapon_heavy_tech
-			research_cost_coeff = 1
-		}
 		folder = {
 			name = giantess_folder
 			position = { x = 0 y = 0 }
 		}
 		categories = { infantry_weapons }
 		enable_subunits = { giantess }
-		enable_equipments = { 
-			giantess_5m 
-			giantess_20m
-			giantess_100m
-		}
 		enable_equipment_modules = {
 			giantess_weapon_standard
-			giantess_weapon_light
-			giantess_weapon_light_improved
-			giantess_weapon_light_advanced
-			giantess_weapon_heavy
-			giantess_weapon_heavy_improved
-			giantess_weapon_heavy_advanced
-			
 			giantess_protection_civilian_clothes
-			giantess_protection_light_armor
-			giantess_protection_heavy_armor
-			
 			giantess_mobility_barefoot
-			giantess_mobility_socks
-			giantess_mobility_shoes
-			
 			giantess_sustenance_malnourished
 			giantess_sustenance_standard_rations
 			giantess_sustenance_feast
-			
-			giantess_equipment_camouflage
-			giantess_equipment_radio
-			giantess_equipment_optics
-			giantess_equipment_medical
-			giantess_equipment_maintenance
-			giantess_equipment_suppression
 		}
 		ai_will_do = { factor = 1 }
 	}

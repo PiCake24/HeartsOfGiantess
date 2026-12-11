@@ -1,3 +1,17 @@
+sp_giantess_growth_serum = {
+	specialization = specialization_giantess
+	prototype_time = sp_time.prototype.short
+	complexity = sp_complexity.small
+	breakthrough_cost = { specialization_giantess = 0 }
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = {
+				localization_key = giantess_growth_serum_project_output_tt
+			}
+		}
+	}
+}
+
 sp_giantess_awakening = {
 	specialization = specialization_giantess
 	prototype_time = sp_time.prototype.medium
@@ -14,10 +28,23 @@ sp_giantess_awakening = {
 	}
 	project_output = {
 		country_effects = {
+			set_technology = { sp_giantess_tech = 1 popup = no }
 			custom_effect_tooltip = {
 				localization_key = SP_UNLOCK_TECH
 				TECH = sp_giantess_tech
 			}
+			custom_effect_tooltip = {
+				localization_key = giantess_awakening_direct_unlocks_tt
+			}
+		}
+		enable_equipments = { giantess_5m }
+		enable_equipment_modules = {
+			giantess_weapon_standard
+			giantess_protection_civilian_clothes
+			giantess_mobility_barefoot
+			giantess_sustenance_malnourished
+			giantess_sustenance_standard_rations
+			giantess_sustenance_feast
 		}
 	}
 }
