@@ -3,6 +3,19 @@ sp_giantess_growth_serum = {
 	prototype_time = sp_time.prototype.short
 	complexity = sp_complexity.small
 	breakthrough_cost = { specialization_giantess = 0 }
+	unique_prototype_rewards = {
+		giantess_growth_serum_research_event_reward = {
+			fire_only_once = yes
+			threshold = { min = 0 max = 100 }
+			weight = { base = 1 }
+			option = {
+				token = giantess_growth_serum_research_event_option
+				iteration_output = {
+					country_effects = { country_event = { id = giantess.1 } }
+				}
+			}
+		}
+	}
 	project_output = {
 		country_effects = {
 			custom_effect_tooltip = {
@@ -17,6 +30,19 @@ sp_giantess_awakening = {
 	prototype_time = sp_time.prototype.medium
 	complexity = sp_complexity.medium
 	breakthrough_cost = { specialization_giantess = 1 }
+	unique_prototype_rewards = {
+		giantess_awakening_research_event_reward = {
+			fire_only_once = yes
+			threshold = { min = 0 max = 100 }
+			weight = { base = 1 }
+			option = {
+				token = giantess_awakening_research_event_option
+				iteration_output = {
+					country_effects = { country_event = { id = giantess.2 } }
+				}
+			}
+		}
+	}
 	resource_cost = {
 		resources = {
 			steel = 20

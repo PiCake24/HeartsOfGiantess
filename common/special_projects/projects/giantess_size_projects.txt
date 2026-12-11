@@ -4,6 +4,19 @@ sp_giantess_20m = {
 	prototype_time = sp_time.prototype.medium
 	complexity = sp_complexity.medium
 	breakthrough_cost = { specialization_giantess = 1 }
+	unique_prototype_rewards = {
+		giantess_20m_research_event_reward = {
+			fire_only_once = yes
+			threshold = { min = 0 max = 100 }
+			weight = { base = 1 }
+			option = {
+				token = giantess_20m_research_event_option
+				iteration_output = {
+					country_effects = { country_event = { id = giantess.3 } }
+				}
+			}
+		}
+	}
 	project_output = {
 		country_effects = {
 			custom_effect_tooltip = {
@@ -20,6 +33,19 @@ sp_giantess_100m = {
 	prototype_time = sp_time.prototype.medium
 	complexity = sp_complexity.medium
 	breakthrough_cost = { specialization_giantess = 1 }
+	unique_prototype_rewards = {
+		giantess_100m_research_event_reward = {
+			fire_only_once = yes
+			threshold = { min = 0 max = 100 }
+			weight = { base = 1 }
+			option = {
+				token = giantess_100m_research_event_option
+				iteration_output = {
+					country_effects = { country_event = { id = giantess.4 } }
+				}
+			}
+		}
+	}
 	project_output = {
 		country_effects = {
 			custom_effect_tooltip = {

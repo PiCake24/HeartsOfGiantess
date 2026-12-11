@@ -1,0 +1,37 @@
+add_namespace = giantess
+
+country_event = {
+	id = giantess.1
+	title = giantess_research.1.t
+	desc = giantess_research.1.d
+	is_triggered_only = yes
+
+	option = { name = giantess_research.1.a }
+}
+
+country_event = {
+	id = giantess.2
+	title = giantess_research.2.t
+	desc = giantess_research.2.d
+	is_triggered_only = yes
+
+	option = { name = giantess_research.2.a }
+}
+
+country_event = {
+	id = giantess.3
+	title = giantess_research.3.t
+	desc = giantess_research.3.d
+	is_triggered_only = yes
+
+	option = { name = giantess_research.3.a }
+}
+
+country_event = {
+	id = giantess.4
+	title = giantess_research.4.t
+	desc = giantess_research.4.d
+	is_triggered_only = yes
+
+	option = { name = giantess_research.4.a }
+}
